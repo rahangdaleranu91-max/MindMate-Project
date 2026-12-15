@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMate - Study Planner</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <div class="planner-container">
+
+        <a href="dashboard.html" class="back-btn">
+            ← Back to Dashboard
+        </a>
+
+        <h1>📚 Study Planner</h1>
+        <p>Plan your study schedule and stay organized!</p>
+
+        <div class="planner-form">
+
+            <h2>Create Study Plan</h2>
+
+            <form id="studyForm">
+
+                <!-- SUBJECT NAME -->
+                <div class="form-group">
+                    <label>Subject Name</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        placeholder="Enter subject name"
+                        required
+                    >
+                </div>
+
+                <!-- STUDY TOPIC -->
+                <div class="form-group">
+                    <label>Study Topic</label>
+
+                    <input
+                        type="text"
+                        id="topic"
+                        placeholder="Enter study topic"
+                        required
+                    >
+                </div>
+
+                <!-- STUDY DATE -->
+                <div class="form-group">
+
+                    <label>Study Date</label>
+
+                    <div class="date-input-wrapper">
+
+                        <input
+                            type="text"
+                            id="dateDisplay"
+                            placeholder="MM/DD/YYYY"
+                            readonly
+                            autocomplete="off"
+                        >
+
+                        <button
+                            type="button"
+                            id="toggleCalendar"
+                        >
+                            📅
+                        </button>
+
+                    </div>
+
+                    <input
+                        type="hidden"
+                        id="studyDate"
+                        required
+                    >
+
+                    <!-- CUSTOM CALENDAR -->
+                    <div
+                        class="custom-calendar"
+                        id="calendarPopup"
+                        hidden
+                    >
+
+                        <div class="calendar-header">
+
+                            <button type="button" id="prevMonth">
+                                ❮
+                            </button>
+
+                            <h3 id="monthYear"></h3>
+
+                            <button type="button" id="nextMonth">
+                                ❯
+                            </button>
+
+                        </div>
+
+                        <div class="calendar-weekdays">
+
+                            <span>Sun</span>
+                            <span>Mon</span>
+                            <span>Tue</span>
+                            <span>Wed</span>
+                            <span>Thu</span>
+                            <span>Fri</span>
+                            <span>Sat</span>
+
+                        </div>
+
+                        <div
+                            class="calendar-days"
+                            id="calendarDays"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+                <!-- SUBMIT BUTTON -->
+                <button type="submit" class="login-submit">
+                    Add Study Plan
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- PROGRESS SUMMARY -->
+        <div class="progress-summary">
+
+            <h2>Study Progress</h2>
+
+            <p>Total Plans: <span id="totalPlans">0</span></p>
+            <p>Completed: <span id="completedPlans">0</span></p>
+            <p>Pending: <span id="pendingPlans">0</span></p>
+
+            <button id="sortByDate" type="button">
+                Sort by Date
+            </button>
+
+            <button id="clearAll" type="button">
+                Clear All Plans
+            </button>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+            <p>Progress: <span id="progressPercent">0%</span></p>
+
+        </div>
+
+        <!-- STUDY LIST -->
+        <div class="study-list">
+
+            <p id="emptyMessage">
+                No study plans available. Add your first plan!
+            </p>
+
+            <p id="notification"></p>
+
+            <h2>Your Study Plans</h2>
+
+            <div class="filter-buttons">
+
+                <button id="showAll">All Plans</button>
+                <button id="showCompleted">Completed</button>
+                <button id="showPending">Pending</button>
+
+            </div>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by subject or topic..."
+                >
+
+                <button type="button" id="clearSearch">
+                    Clear Search
+                </button>
+
+            </div>
+
+            <ul id="studyList"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="JS/study-planner.js"></script>
+
+</body>
+
+</html>

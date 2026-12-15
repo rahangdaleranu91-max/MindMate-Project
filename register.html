@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMate - Register</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <div class="login-container register-page">
+
+        <div class="login-box register-box">
+
+            <div class="login-logo">
+                <span>🧠</span>
+                <h2>MindMate</h2>
+            </div>
+
+            <h1>Create Account</h1>
+            <p>Start your better learning journey with us.</p>
+
+            <form id="registerForm" novalidate>
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="fullName"
+                    placeholder="Enter your name" required>
+                    <p class="form-error" id="nameError"></p>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="registerEmail"
+                    placeholder="Enter your email" required>
+                    <p class="form-error" id="emailError"></p>
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="registerPassword"
+                    placeholder="Create password" required>
+                    <p class="form-error" id="passwordError"></p>
+                </div>
+
+                <div class="form-group">
+                    <label>Confirm Password</label>
+                    <input type="password" id="confirmPassword"
+                    placeholder="Confirm password" required>
+                    <p class="form-error" id="confirmPasswordError"></p>
+                </div>
+
+                <button type="submit" class="login-submit">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="login-footer">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+            <a href="index.html" class="back-home">
+                ← Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>

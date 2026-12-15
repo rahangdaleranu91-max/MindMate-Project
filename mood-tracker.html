@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMate - Mood Tracker</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <div class="mood-container">
+        <a href="dashboard.html" class="back-btn">← Back to Dashboard</a>
+
+        <h1>😊 Mood Tracker</h1>
+        <p>Track your mood and understand yourself better!</p>
+
+<div class="mood-form">
+    <div class="mood-form">
+    <h2>How are you feeling today?</h2>
+
+    <form id="moodForm">
+        <label>Select Your Mood</label>
+
+        <div class="mood-options">
+            <button type="button" class="mood-btn" data-mood="Happy">😊 Happy</button>
+            <button type="button" class="mood-btn" data-mood="Sad">😢 Sad</button>
+            <button type="button" class="mood-btn" data-mood="Angry">😡 Angry</button>
+            <button type="button" class="mood-btn" data-mood="Calm">😌 Calm</button>
+            <button type="button" class="mood-btn" data-mood="Anxious">😟 Anxious</button>
+        </div>
+
+        <label for="moodNote">Write about your day</label>
+        <textarea id="moodNote" maxlength="200" placeholder="Write how you are feeling"></textarea>
+        <p id="charCount">0/200 characters</p>
+
+        <button type="submit" id="saveMoodBtn">Save Mood</button>
+    </form>
+</div>
+
+   
+        <div class="mood-trend">
+            <h3>Your Mood Trend</h3>
+            <p id="moodTrend">No mood data available</p>
+        </div>
+
+        <div class="weekly-summary">
+            <h3>Weekly Mood Summary</h3>
+            <p id="weeklyTotal">Total moods this week: 0</p>
+            <p id="weeklyHappy">Happy: 0</p>
+            <p id="weeklySad">Sad: 0</p>
+            <p id="weeklyCalm">Calm: 0</p>
+            <p id="weeklyAngry">Angry: 0</p>
+            <p id="weeklyAnxious">Anxious: 0</p>
+        </div>
+
+        <div class="mood-calendar">
+    <h3>📅 Mood Calendar</h3>
+
+    <input type="month" id="moodMonth">
+
+    <div id="calendarDays"></div>
+    <div class="mood-legend">
+    <span><i class="legend-happy"></i> Happy</span>
+    <span><i class="legend-sad"></i> Sad</span>
+    <span><i class="legend-calm"></i> Calm</span>
+    <span><i class="legend-angry"></i> Angry</span>
+    <span><i class="legend-anxious"></i> Anxious</span>
+
+    <div class="monthly-mood-summary" id="monthlyMoodSummary">
+    Monthly Summary
+</div>
+<div class="mood-analytics">
+    <h3>📊 Mood Analytics</h3>
+
+    <div id="moodChart"></div>
+</div>
+</div>
+</div>
+
+
+        <div class="mood-stats">
+
+            <div class="stat-card">
+                <h3>Total Moods</h3>
+                <p id="totalMoods">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>😊 Happy</h3>
+                <p id="happyCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>😢 Sad</h3>
+                <p id="sadCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>😌 Calm</h3>
+                <p id="calmCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>😠 Angry</h3>
+                <p id="angryCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>😟 Anxious</h3>
+                <p id="anxiousCount">0</p>
+            </div>
+
+        </div>
+
+        <div class="mood-history">
+
+            <h2>My Mood History</h2>
+            <button type="button" id="clearMoodsBtn">
+    Clear All Moods
+</button>
+
+        <button type="button" id="exportMoodsBtn">
+    Export Mood History
+</button>
+
+            <input
+                type="text"
+                id="searchMood"
+                placeholder="Search mood..."
+            >
+
+            <div id="moodList"></div>
+
+            <p id="emptyMood">
+                No mood records yet. Start tracking your mood!
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="JS/mood-tracker.js"></script>
+</body>
+</html>
+
+

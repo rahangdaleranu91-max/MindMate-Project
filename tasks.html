@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMate - Task Manager</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+   
+
+    <div class="task-container">
+         <a href="dashboard.html" class="back-btn">← Back to Dashboard</a>
+
+        <h1>✅ Task Manager</h1>
+        <p>Manage your daily tasks in one place!</p>
+
+        <form id="taskForm">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task"
+                required
+            >
+
+            <input
+                type="date"
+                id="taskDate"
+                required
+            >
+
+            <button type="submit">Add Task</button>
+
+        </form>
+
+
+         
+<div class="task-stats">
+    <div class="stat-box">
+        <h3>Total Tasks</h3>
+        <p id="totalTasks">0</p>
+    </div>
+
+    <div class="stat-box">
+        <h3>Completed</h3>
+        <p id="completedTasks">0</p>
+    </div>
+
+    <div class="stat-box">
+        <h3>Pending</h3>
+        <p id="pendingTasks">0</p>
+    </div>
+</div>
+
+
+    
+<input
+    type="text"
+    id="searchTask"
+    placeholder="🔍 Search your tasks..."
+>
+
+
+        <h2>My Tasks</h2>
+
+      <div class="task-filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="pending">Pending</button>
+    <button class="filter-btn" data-filter="completed">Completed</button>
+</div>  <div id="taskList"></div>
+
+<button id="clearAllTasks">Clear All Tasks</button>
+
+        <p id="emptyTasks">No tasks available. Add your first task!</p>
+
+    </div>
+
+    <script src="JS/tasks.js"></script>
+
+</body>
+</html>

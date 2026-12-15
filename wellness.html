@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMate - Wellness</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <div class="wellness-container">
+
+        <a href="dashboard.html" class="back-btn">← Back to Dashboard</a>
+
+        <div class="wellness-header">
+            <h1>🌿 Wellness Center</h1>
+            <p>Take care of your mind and body.</p>
+        </div>
+
+        <div class="wellness-section">
+
+    <h2>😴 Sleep Tracker</h2>
+
+    <div class="wellness-card">
+
+        <h3>How many hours did you sleep?</h3>
+
+        <form id="sleepForm">
+
+            <input
+                type="number"
+                id="sleepHours"
+                placeholder="Enter sleep hours"
+                min="0"
+                max="24"
+                step="0.5"
+                required
+            >
+
+            <button type="submit">Save Sleep</button>
+
+        </form>
+
+        <p id="sleepMessage"></p>
+
+    </div>
+
+</div>
+
+<div class="wellness-section">
+
+    <h2>🌱 Daily Habits</h2>
+
+    <div class="wellness-card">
+
+        <h3>Track Your Daily Habits</h3>
+
+        <div class="habit-item">
+            <label>
+                <input type="checkbox" class="habitCheckbox">
+                Drink 8 Glasses of Water 💧
+            </label>
+        </div>
+
+        <div class="habit-item">
+            <label>
+                <input type="checkbox" class="habitCheckbox">
+                Exercise for 30 Minutes 🏃
+            </label>
+        </div>
+
+        <div class="habit-item">
+            <label>
+                <input type="checkbox" class="habitCheckbox">
+                Meditation for 10 Minutes 🧘
+            </label>
+        </div>
+
+        <p id="habitProgress">0 / 3 Habits Completed</p>
+
+        <div class="habit-progress-bar">
+    <div id="habitProgressFill"></div>
+</div>
+     
+      <div class="wellness-section">
+
+    <h2>💚 Self-Care Tips</h2>
+
+    <div class="wellness-card">
+
+        <div id="selfCareTip">
+            Drink enough water throughout the day. 💧
+        </div>
+
+        <button id="nextTipBtn">Next Tip</button>
+
+    </div>
+
+</div>
+
+    </div>
+
+</div>
+
+<!-- Daily Wellness Summary -->
+
+<div class="wellness-section" id="wellnessSummary">
+    <h2>📊 Daily Wellness Summary</h2>
+
+    <div class="wellness-summary">
+
+        <div class="summary-card">
+            <h3>😴 Sleep Score</h3>
+            <p id="sleepScore">0 / 100</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>🌱 Habit Score</h3>
+            <p id="habitScore">0 / 100</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>💚 Overall Score</h3>
+            <p id="overallScore">0 / 100</p>
+        </div>
+
+    </div>
+</div>
+
+    </div>
+
+    <script src="JS/wellness.js"></script>
+
+</body>
+</html>

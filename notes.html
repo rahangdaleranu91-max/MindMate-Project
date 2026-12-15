@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMate - Notes Manager</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div class="notes-container">
+    <a href="dashboard.html" class="back-btn">← Back to Dashboard</a>
+
+    <h1>📝 Notes Manager</h1>
+    <p>Save your important study notes in one place!</p>
+
+    <form id="notesForm">
+
+        <input type="text" id="noteTitle"
+        placeholder="Enter note title" required>
+
+        <select id="noteSubject" required>
+            <option value="">Select Subject</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Python">Python</option>
+            <option value="C++">C++</option>
+            <option value="DSA">DSA</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <textarea id="noteContent"
+        placeholder="Write your notes here..." required></textarea>
+
+        <button type="submit" id="saveNoteBtn">Add Note</button>
+
+        <button type="button" id="cancelEditBtn" style="display: none;">
+    Cancel Edit
+</button>
+
+    </form>
+
+    <div class="notes-search">
+        <input type="text" id="searchNotes"
+        placeholder="Search notes...">
+    </div>
+
+
+    
+<div class="subject-filter">
+    <select id="filterSubject">
+        <option value="all">All Subjects</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="Python">Python</option>
+        <option value="C++">C++</option>
+        <option value="DSA">DSA</option>
+        <option value="Other">Other</option>
+    </select>
+</div>
+  
+
+    <h2>My Notes</h2>
+
+    <div id="notesList"></div>
+
+    <p id="emptyNotes">No notes available. Add your first note!</p>
+
+</div>
+
+<script src="JS/notes.js"></script>
+</body>
+</html>
