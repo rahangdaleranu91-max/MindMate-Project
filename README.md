@@ -12,6 +12,12 @@ MindMate is a student-focused web application designed to help students manage t
 - **Progress Tracker:** Monitor study and task completion.
 - **Daily Wellness:** Track sleep, daily habits, and wellness scores.
 
+## 📸 Project Screenshots
+
+### Dashboard
+
+![MindMate Dashboard](assets/dashboard.png)
+
 ## 🛠️ Technologies Used
 
 - HTML5
